@@ -1,5 +1,7 @@
 # Watch My Token Burn
 
+![Watch My Token Burn: See what your coding sessions use and cost.](.github/branding/banner.jpg)
+
 A zero-dependency terminal dashboard for tracking token usage, context windows, rate limits, and cost signals for **Claude Code** and **OpenAI Codex** sessions.
 
 The production implementation is still the Node.js app in `src/`. This repo now also includes:
